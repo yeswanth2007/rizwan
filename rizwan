@@ -1,0 +1,10 @@
+# A simple Python program
+# Prints "Hello, World!" and does a basic calculation
+
+print("Hello, World!")
+
+# Let's do a small calculation
+a = 5
+b = 3
+sum = a + b
+print("The sum of", a, "and", b, "is:", sum)
